@@ -1,18 +1,18 @@
 {
-  "horas": 224,
+  "horas": 228,
   "desde": "Oct 28 2024",
   "linguagens": [
     {
       "nome": "Python",
-      "pct": 40.5
+      "pct": 40.2
     },
     {
       "nome": "HTML",
-      "pct": 29.8
+      "pct": 29.2
     },
     {
       "nome": "TypeScript",
-      "pct": 7.8
+      "pct": 7.7
     },
     {
       "nome": "JavaScript",
@@ -20,7 +20,7 @@
     },
     {
       "nome": "CSS",
-      "pct": 1.6
+      "pct": 1.5
     }
   ]
 }
